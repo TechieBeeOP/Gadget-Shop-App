@@ -1,0 +1,6 @@
+{
+  "name": "Device N Gear",
+  "description": "Mobile gadget shop management system for inventory, POS, purchases, accounting, customer dues, and serial tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
